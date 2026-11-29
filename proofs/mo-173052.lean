@@ -16,8 +16,5 @@ private def p0 (t x z : Bool) : ℚ :=
   else (if x then 1 / 4 else (if z then 1 / 2 else 0))
 
 theorem OMA.solution : type_of% @OMA.S_mo_173052.main := by
-  refine ⟨p0, ?_, ?_, ?_, ?_⟩
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
-  · decide +kernel
+  refine ⟨p0, ?_⟩
+  decide +kernel
