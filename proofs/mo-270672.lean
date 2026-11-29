@@ -1,5 +1,4 @@
 import OMAStatements.S_mo_270672
-import Mathlib
 
 open Matrix
 
@@ -22,11 +21,7 @@ theorem aux : ¬ (∀ (p : ℕ) [Fact p.Prime] (n : ℕ) (A : Matrix (Fin n) (Fi
       have h2 := congrFun (congrFun h0 0) 0
       revert h2
       decide
-    · decide
-    · decide
-    · decide
-    · decide
-    · decide
+    all_goals decide
 
 end OMA.S_mo_270672
 
